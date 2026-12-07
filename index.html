@@ -14,6 +14,8 @@
     <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
     <link rel="stylesheet" href="style.css" />
     <script defer src="https://cloud.umami.is/script.js" data-website-id="db10fc64-20cd-473d-af6e-c0c0a473a1b7"></script>
+    <link rel="stylesheet" href="bismillah-500/scenes.css" />
+    <script defer src="bismillah-500/scenes.js"></script>
   </head>
   <body>
     <header data-color="rust">
@@ -75,7 +77,7 @@
     <hr class="divider" />
 
     <main class="catalog">
-      <article class="entry" id="tape001" data-color="bismillah-pink">
+       <article class="entry" id="tape001" data-color="bismillah-pink">
         <div class="entry-meta">
           <span class="date">2026.12.01</span>
           <span class="code">TAPE-001</span>
@@ -83,7 +85,16 @@
           <span class="type">beat tape · music</span>
         </div>
         <div class="entry-detail">
-          <img src="assets/tapes/tape001.jpg" alt="TAPE-001" />
+          <a class="scene-link" href="bismillah-500/" aria-label="Enter BISMILLAH 500">
+            <div class="scene laundering">
+              <img class="layer" src="assets/bismillah-500/laundering/1.png" alt="" />
+              <img class="layer loop" src="assets/bismillah-500/gifs/redaction.gif" alt="" />
+              <img class="layer loop" src="assets/bismillah-500/gifs/drip.gif" alt="" />
+              <img class="layer loop" src="assets/bismillah-500/gifs/exportmoneyrain.gif" alt="" />
+              <img class="layer shadow tilt" data-measure src="assets/bismillah-500/laundering/2.png" alt="" />
+              <img class="layer shadow" src="assets/bismillah-500/laundering/3.png" alt="" />
+            </div>
+          </a>
           <div class="download-row">
             <a
               href="https://orientcharters.bandcamp.com/album/bismillah-500"
@@ -91,23 +102,24 @@
               class="download"
               target="_blank"
               rel="noopener"
-              >Bandcamp</a
+              >Buy!</a
             >
-            <a
+            <a href="bismillah-500/" class="download">Enter?</a>
+            <!--a
               href="https://soundcloud.com/orientcharters/sets/bismillah-500"
               data-umami-event="out-soundcloud-tape001"
               class="download"
               target="_blank"
               rel="noopener"
-              >Soundcloud</a
-            >
+              >Listen...</a
+          -->
             <a
               href="assets/tapes/tape001-tracklist.png"
               data-umami-event="view-tracklist-tape001"
               class="download"
-              rel="noopener"
-              >Tracklist</a
+              >Tracklist...</a
             >
+          </div>
         </div>
       </article>
 
