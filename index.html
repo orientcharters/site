@@ -16,7 +16,7 @@
     <script defer src="https://cloud.umami.is/script.js" data-website-id="db10fc64-20cd-473d-af6e-c0c0a473a1b7"></script>
   </head>
   <body>
-    <header>
+    <header data-color="rust">
       <div class="dispatch">
         <!--span>Transmitting on</span-->
         <a href="https://instagram.com/orientcharters" target="_blank" data-umami-event="out-instagram-header">Instagram</a>
@@ -75,7 +75,7 @@
     <hr class="divider" />
 
     <main class="catalog">
-      <article class="entry" id="tape001">
+      <article class="entry" id="tape001" data-color="bismillah-pink">
         <div class="entry-meta">
           <span class="date">2026.12.01</span>
           <span class="code">TAPE-001</span>
@@ -112,7 +112,7 @@
       </article>
 
 
-      <article class="entry" id="zine003">
+      <article class="entry" id="zine003" data-color="blue">
         <div class="entry-meta">
           <span class="date">2026.11.05</span>
           <span class="code">ZINE-003</span>
@@ -132,7 +132,7 @@
         </div>
       </article>
 
-      <article class="entry" id="oc003">
+      <article class="entry" id="oc003" data-color="blue">
         <div class="entry-meta">
           <span class="date">2026.11.05</span>
           <span class="code">OC-003</span>
@@ -144,7 +144,7 @@
         </div>
       </article>
 
-      <article class="entry" id="co001">
+      <article class="entry" id="co001" data-color="excisedept-orange">
         <div class="entry-meta">
           <span class="date">2026.06.10</span>
           <span class="code">CO-001</span>
@@ -166,7 +166,7 @@
         </div>
       </article>
 
-      <article class="entry" id="zine002">
+      <article class="entry" id="zine002" data-color="green">
         <div class="entry-meta">
           <span class="date">2026.06.08</span>
           <span class="code">ZINE-002</span>
@@ -186,7 +186,7 @@
         </div>
       </article>
 
-      <article class="entry" id="oc002">
+      <article class="entry" id="oc002" data-color="green">
         <div class="entry-meta">
           <span class="date">2026.06.06</span>
           <span class="code">OC-002</span>
@@ -198,7 +198,7 @@
         </div>
       </article>
 
-      <article class="entry" id="zine001">
+      <article class="entry" id="zine001" data-color="rust">
         <div class="entry-meta">
           <span class="date">2026.06.03</span>
           <span class="code">ZINE-001</span>
@@ -218,7 +218,7 @@
         </div>
       </article>
 
-      <article class="entry" id="oc001">
+      <article class="entry" id="oc001" data-color="rust">
         <div class="entry-meta">
           <span class="date">2026.06.01</span>
           <span class="code">OC-001</span>
@@ -236,5 +236,22 @@
     <footer>
       <p>© ORIENT CHARTERS</p>
     </footer>
+
+    <script>
+  const colorSections = [...document.querySelectorAll("[data-color]")];
+
+  function updateColor() {
+    const middle = window.innerHeight / 2;
+    const current = colorSections.findLast(
+      (el) => el.getBoundingClientRect().top <= middle
+    ) || colorSections[0];
+    document.body.style.setProperty("--bg", `var(--${current.dataset.color})`);
+  }
+
+  window.addEventListener("scroll", updateColor, { passive: true });
+  window.addEventListener("resize", updateColor);
+  window.addEventListener("load", updateColor);
+  updateColor();
+</script>
   </body>
 </html>
